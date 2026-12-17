@@ -1,11 +1,5 @@
 CARLEMAN RESTART CIRCUITS
 
-Source
-https://github.com/barseniev/variational_carleman_restarts
-Commit f56e67f0480be202fa7f4849ff2fbcdcb3fe9b66
-Notebook fig2_checkpoint_bounds.ipynb, refined_exact_readout loop.
-The source snapshot is included as repository_source.zip.
-
 Both OpenQASM 2.0 files use the first incoming restart record (t = 0),
 Carleman order N = 2 and a segment of length 0.0625. The 128-node
 LCHS operator is synthesized to qelib1.inc gates. The PDFs group the
